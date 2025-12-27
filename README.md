@@ -17,3 +17,4 @@ Series I really dont fw (you can ask me why too, I have my reasons):
 
 - Hazbin hotel / Helluva / Anything Vivziepop
 - DSMP / any SMP
+- BlueyCapsules
