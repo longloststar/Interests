@@ -1,8 +1,10 @@
 Welcome to my page! My names Elton.
 
-Im a big fat nerd, meaning I really love anything sci-fi or space related, but I also really enjoy horror franchises. My interests bounce around a lot!
+Im a big fat nerd, meaning I really love anything sci-fi or space related, but I also really enjoy horror franchises. My interests bounce around a lot! 
+So everything with a * is my current hyperfixation (most likely what my skin is)
 Heres a good general list:
 
+- Eddsworld*
 - Batman
 - Five Nights at Freddys
 - Ghostbusters
